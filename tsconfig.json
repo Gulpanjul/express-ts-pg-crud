@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    /* Target modern Node.js */
+    "target": "es2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+
+    /* Folder structure */
+    "rootDir": "src",
+    "outDir": "dist",
+
+    /* Helper flags */
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "sourceMap": true,
+
+    /* Type safety */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
