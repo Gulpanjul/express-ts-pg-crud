@@ -35,3 +35,10 @@ export const authMiddleware = (
     return res.status(401).json({ message: "Invalid or expired token" });
   }
 };
+
+export const generateToken = (user: { id: number; username: string }) => {
+  const payload = { id: user.id, username: user.username };
+  const token = jwt.sign(payload, JWT_SECRET, { expiresIn: "1h" });
+
+  return token;
+};

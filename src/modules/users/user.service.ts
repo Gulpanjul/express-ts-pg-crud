@@ -20,7 +20,7 @@ export const createUser = async (username: string, password: string) => {
 
 export const findUserByUsername = async (username: string) => {
   const result = await pool.query(
-    `SELECT id, username FROM users WHERE username = $1`,
+    `SELECT id, username, password FROM users WHERE username = $1`,
     [username]
   );
   return result.rows[0] ?? null;
